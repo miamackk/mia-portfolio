@@ -1,6 +1,6 @@
 # Mia McCarthy — Portfolio
 
-Personal site with three pages (Art Projects, Coding Projects, About Me), built with D3 and bundled with Parcel.
+All about me and the things I've made! Three pages (Art Projects, Coding Projects, About Me), built with D3 and bundled with Parcel.
 
 ## Run it
 
