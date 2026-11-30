@@ -32,26 +32,3 @@ mia-portfolio/
         ├── aboutPage.js
         └── modal.js        # detail popup
 ```
-
-## Adding content
-
-**Art piece** — drop the photo in `src/images/`, then add to `art_projects.json`:
-
-```json
-{
-  "id": "unique-id",
-  "title": "Title",
-  "medium": "Acrylic on canvas",
-  "year": 2026,
-  "width_in": 16,
-  "height_in": 20,
-  "image": "images/your-photo.jpg",
-  "description": "..."
-}
-```
-
-`width_in` / `height_in` are the real canvas dimensions; tiles are drawn to scale against each other. Leave `image` empty to show a placeholder.
-
-**Coding project** — add to `coding_projects.json`. Links with an empty `url` are hidden.
-
-**New tab** — add a button with a `data-page` key in `index.html`, write a `renderXPage(container)` function, and register it in `PAGES` in `main.js`.
