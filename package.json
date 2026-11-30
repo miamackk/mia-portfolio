@@ -1,0 +1,22 @@
+{
+  "name": "mia-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio site: art projects, coding projects, and about me. Built with D3.",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel index.html --open",
+    "build": "parcel build index.html --public-url ./",
+    "clean": "rm -rf dist .parcel-cache"
+  },
+  "dependencies": {
+    "d3": "^7.9.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.12.0",
+    "parcel-reporter-static-files-copy": "^1.5.3"
+  },
+  "staticFiles": [
+    { "staticPath": "src/images", "staticOutPath": "images" },
+    { "staticPath": "src/videos", "staticOutPath": "videos" }
+  ]
+}

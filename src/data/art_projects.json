@@ -1,0 +1,123 @@
+[
+    {
+    "id": "my-face",
+    "title": "In My Head",
+    "medium": "Acrylic paint",
+    "year": 2025,
+    "width_in": 24,
+    "height_in": 18,
+    "image": "images/face_painting.jpg",
+    "description": ""
+  },
+      {
+    "id": "self_portrait",
+    "title": "Self Portrait",
+    "medium": "Acrylic paint",
+    "year": 2025,
+    "width_in": 18,
+    "height_in": 24,
+    "image": "images/self_portrait.jpg",
+    "description": ""
+  },
+    {
+    "id": "im-afraid",
+    "title": "I'm Afraid This is All I'll Ever Be",
+    "medium": "Acrylic on cardboard, collaging",
+    "year": 2021,
+    "width_in": 12,
+    "height_in": 12.5,
+    "image": "images/im_afraid.jpg",
+    "description": ""
+  },
+  {
+    "id": "excuse-me",
+    "title": "Excuse Me",
+    "medium": "Acrylic paint",
+    "year": 2025,
+    "width_in": 28,
+    "height_in": 42,
+    "image": "images/final_large.jpg",
+    "description": ""
+  },
+    {
+    "id": "flipbox",
+    "title": "Maybe Twenty of Them. Maybe More.",
+    "medium": "Motorized Flipbox",
+    "year": 2026,
+    "width_in": 20,
+    "height_in": 20,
+    "video": "images/flipbox.mp4",
+    "poster": "images/flipbox_image.jpg",
+    "description": ""
+  },
+  {
+    "id": "dominoes",
+    "title": "Dominoes",
+    "medium": "Acrylic paint, collaging, colored pencil",
+    "year": 2021,
+    "width_in": 15,
+    "height_in": 12,
+    "image": "images/dominoes.jpg",
+    "description": ""
+  },
+  {
+    "id": "lorelei",
+    "title": "Where's Your Love Now?",
+    "medium": "Acrylic on canvas",
+    "year": 2026,
+    "width_in": 4,
+    "height_in": 5,
+    "image": "images/lorelei.jpg",
+    "description": ""
+  },
+  {
+    "id": "skeleton",
+    "title": "Isolation",
+    "medium": "Acrylic on cardboard, collaging",
+    "year": 2021,
+    "width_in": 12,
+    "height_in": 12.5,
+    "image": "images/skeleton.jpg",
+    "description": ""
+  },
+  {
+    "id": "slaughterhouse_five",
+    "title": "So It Goes",
+    "medium": "Acrylic on cardboard, collaging",
+    "year": 2022,
+    "width_in": 26,
+    "height_in": 10,
+    "image": "images/slaughterhouse_five.jpg",
+    "description": ""
+  },
+  {
+    "id": "nothing-matters",
+    "title": "Nothing Matters",
+    "medium": "Acrylic on cardboard, collaging, oil paster, chalk pastel",
+    "year": 2022,
+    "width_in": 14,
+    "height_in": 12,
+    "image": "images/nothing_matters.jpg",
+    "description": ""
+  },
+  {
+    "id": "extremely_loud",
+    "title": "Extremely Loud and Incredibly Close",
+    "medium": "Acrylic on cardboard, collaging",
+    "year": 2022,
+    "width_in": 28,
+    "height_in": 40,
+    "image": "images/extremely_loud.jpg",
+    "description": ""
+  },   
+  {
+    "id": "cells",
+    "title": "This is the One That Happened",
+    "medium": "Acrylic paint, oil pastel, collaging",
+    "year": 2022,
+    "width_in": 12,
+    "height_in": 14,
+    "image": "images/cells.jpg",
+    "description": ""
+  }
+]

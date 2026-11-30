@@ -1,0 +1,66 @@
+[
+  {
+    "id": "art-capstone",
+    "title": "Feature Detection and Projection for Artists",
+    "year": 2026,
+    "tags": ["Python", "PyTorch", "OpenCV", "MediaPipe", "Kivy"],
+    "summary": "Capstone project with Ege Taktak. A CNN is trained to detect features in a reference image that the user uploads to create a simplified sketch which highlights the reference image's prominent features in order to build the skills to understand facial proportions. The user can point their webcam at their paper and the program detects their paper and projects either the reference image or the simplified sketch onto the paper on the screen. The user then gets real time feedback on how accurate their sketch is.",
+    "video": "images/capstone_example.mp4",
+    "poster": "",
+    "links": [{ "label": "GitHub Repo", "url": "https://github.com/egetaktak1212/ArtCapstone" }, { "label": "Paper", "url": "https://drive.google.com/file/d/1vMeiRNM0H4E-YeBf2vaQRN7jdZ0dNIJz/view?usp=sharing" }]
+  },
+    {
+    "id": "neopixel",
+    "title": "Illusion Recreation",
+    "year": 2026,
+    "tags": ["Arduino", "C++", "Hardware"],
+    "video": "images/lilac_chaser.mp4",
+    "summary": "*IN PROGRESS* Twelve NeoPixel jewels, coded light sequence on an Arduino Uno, also including potentiometers controlling the speed, hue, and brightness of the LEDs (and an external power supply). This is a physical recreation of the Lilac Chaser illusion, an illusion which uses the negative after image effect to make it appear as though a light of the opposing color is traveling around the circle, when in reality the light is off.",
+    "links": [{ "label": "Code", "url": "" }]
+  },
+  {
+    "id": "3d_reconstruction",
+    "title": "3D Reconstruction of a 2D Image",
+    "year": 2025,
+    "tags": ["Python", "OpenCV", "Computer Vision"],
+    "image": "images/reconstruction.jpg",
+    "summary": "I implemented a “simple vision system” from MIT’s Foundations of Computer Vision, where I recovered a 3D scene from a single photograph using convolution and geometry, no depth sensor or machine learning. My program detects edges, classifies each one as vertical or horizontal in 3D, and labels where objects touch the ground versus where they block what’s behind them.",
+    "links": [{ "label": "Code", "url": "" }]
+  },
+  {
+    "id": "computer_vision",
+    "title": "Foundations of Computer Vision Textbook Support",
+    "year": 2025,
+    "image": "images/comp_vision_textbook.jpg",
+    "tags": ["Python", "Google Colab", "numPy", "OpenCV"],
+    "summary": "Provided code for figures in MIT’s Foundations of Computer Vision textbook to foster student understanding of topics such as Linear Image Filtering, Fourier Analysis, Image Derivatives, and Temporal Filters. The textbook itself features images and a verbal explanation of the concepts, but there is never any code provided which makes students struggle to make the connection from concept to code. My code bridges this gap.",
+    "links": [{"label": "GitHub Repo", "url": "https://github.com/miamackk/Foundations-Of-Computer-Vision-Code" }]
+  },
+  {
+    "id": "artis-sankey",
+    "title": "Diverging Sankey: African Small Pelagics",
+    "year": 2026,
+    "tags": ["D3.js", "Parcel"],
+    "video": "images/sankey.mp4",
+    "summary": "Diverging sankey diagram where each African producing country sits in the middle, with trade within Africa and exports to other continents diverging to either side. Optional geographic context can be added, where clicking a button expands a map of Africa with the current destination countries highlighted in blue where the opacity of the color represents the amount of trade into that country. Mauritania has been continuing to export more fish out of Africa than into Africa to sell their catches as fish food for aquaculture (fish farming) in other continents, which is problematic as Mauritania is an essential provider of food to African countries. This chart aims to highlight this trend and predict whether other African countries are trending towards doing the same.",
+    "links": [{ "label": "Code", "url": "" }]
+  },
+  {
+    "id": "artis-treemap",
+    "title": "ARTIS Seafood Treemap",
+    "year": 2026,
+    "tags": ["D3.js", "Node/Express", "DuckDB", "Parquet"],
+    "video": "images/treemap_vis.mp4",
+    "summary": "Interactive zoomable treemap which features 2,400+ species of aquatic animals. Rectangle size correlates to global seafood consumption. Option to filter by year, exporter, consumer, capture-method. Backed by DuckDB queries to read Parquet files in real time.",
+    "links": [{ "label": "Code", "url": "" }]
+  },
+  {
+    "id": "frisbee-stats",
+    "title": "Ultimate Frisbee Stats",
+    "year": 2025,
+    "tags": ["D3.js"],
+    "video": "images/frisbee_vis.mp4",
+    "summary": "A visualization which features a bump chart of team rankings for the Women's college ultimate frisbee leage linked to a bar chart and a tournament panel showing each game played in a season and how it affected a scoring system called 'Power Rating.'",
+    "links": [{ "label": "Github Repo", "url": "https://github.com/miamackk/2024-USAU-Data" }]
+  }
+]

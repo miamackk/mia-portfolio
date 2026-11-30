@@ -1,0 +1,26 @@
+{
+  "photos": [
+  "images/me.jpg",
+  "images/young-mia.jpg",
+  "images/poster.jpg",
+  "images/dabl.jpg",
+  "images/painting-class.jpg",
+  "images/solder.jpg"
+],
+    
+  "bioHeading": "My Background",
+  "previewCount": 2,
+  "paragraphs": [
+    "My name is Mia, I'm a senior at American University, and I'm a computer science major (with a focus in computational media) and an artist. I’m completely thrilled when a project needs both of those skills.",
+    "I currently work as a Lab Technician at American University's Design and Build Lab where I oversee the lab to enforce safety practices and to support any technical, design, or creative challenges. This job has helped me learn I am in love with the intersection of art and coding. My dream is to use my programming and problems solving skills in combonation with my creativity and traditional art background.",
+    "I've been an artist for as long as I can remember- when I was just 3 years old the Philadelphia Museum of Art asked to feature my piece, a drawing of my mom, in their exhibition to support young artists. I've made as much art as possible since then, doing summer workshops at the Philadelphia Academy of Fine Arts, taking AP 2D Design and AP drawing in high school, and taking multiple art courses in college (painting and an arduino-based sculpture class). I'm also currently enrolled in sculpture, printmaking, and drawing.",
+    "I started coding my Junior year of high school when my best friend got me a job as a coding instructor for kids. At the time I knew no code, so I scrambled to teach myself as much JavaScript as possible in the 2 weeks before the job started. I ended up getting placed as employee of the month my first month, as the kids I taught showed the most progress in the establishment. I immediately enrolled in AP Computer Science and AP Computer Science Principles for the next year and I've been coding every day ever since.",
+    "Something random that I'm very passionate about is Ultimate Frisbee. I am the captain of American University's women's ultimate frisbee team. I discovered this sport as a freshman at AU and I have been hooked since then, playing in pick up games when I travel, in adult club leagues over the summer, and of course on AU's team. Staying active is a huge part of my life and this 'About Me' page would feel incomplete without mentioning something so important."
+  ],
+  "skills": ["Python", "Unity", "Blender", "D3.js", "JavaScript / Node.js", "C++", "Java", "Linear Algebra", "Computer Vision", "Arduino", "Traditional Art Techniques: Painting, drawing, sculpture"],
+  "contact": [
+    { "label": "Email", "url": "mailto:miamcc531@gmail.com" },
+    { "label": "GitHub", "url": "https://github.com/miamackk" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mia-mccarthy-2092a42b2/" }
+  ]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mia McCarthy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <!-- Magazine cut-out letters. Screen readers read the hidden text instead. -->
+    <!-- Hover (or tap) the letters to show where they came from -->
+    <div class="name-wrap" tabindex="0" aria-describedby="name-credit">
+      <h1 class="name name-letters">
+        <span class="visually-hidden">Mia McCarthy</span>
+        <span class="name-word" aria-hidden="true">
+          <img src="./src/images/name/01_M.webp" alt="" />
+          <img src="./src/images/name/02_i.webp" alt="" />
+          <img src="./src/images/name/03_A.webp" alt="" />
+        </span>
+        <span class="name-word" aria-hidden="true">
+          <img src="./src/images/name/04_M.webp" alt="" />
+          <img src="./src/images/name/05_c.webp" alt="" />
+          <img src="./src/images/name/06_C.webp" alt="" />
+          <img src="./src/images/name/07_A.webp" alt="" />
+          <img src="./src/images/name/08_R.webp" alt="" />
+          <img src="./src/images/name/09_t.webp" alt="" />
+          <img src="./src/images/name/10_H.webp" alt="" />
+          <img src="./src/images/name/11_Y.webp" alt="" />
+        </span>
+      </h1>
+      <p class="name-credit" id="name-credit" role="tooltip">
+        All letters above sourced from
+        <a href="https://books.google.com/books?id=KGDrsFd2tW4C&amp;source=gbs_all_issues_r&amp;cad=1" target="_blank" rel="noopener"><em>Popular Science</em> magazine, May 2005 edition</a>
+        (my birth month)
+      </p>
+    </div>
+    <p class="tagline">artist and computer science student building tools where art and code meet</p>
+    <p class="tagline2">lab technician | undergraduate research assistant| teaching assistant| ultimate frisbee captain</p>
+    <!-- Tab buttons: data-page must match a key in PAGES (src/js/main.js) -->
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" data-page="art">Art Projects</button>
+      <button class="tab" role="tab" data-page="coding">Coding Projects</button>
+      <button class="tab" role="tab" data-page="about">About Me</button>
+    </nav>
+  </header>
+
+  <!-- Each page renders into here -->
+  <main id="page" aria-live="polite"></main>
+
+  <!-- Detail popup for art pieces -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="Close">&times;</button>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/js/main.js"></script>
+</body>
+</html>
